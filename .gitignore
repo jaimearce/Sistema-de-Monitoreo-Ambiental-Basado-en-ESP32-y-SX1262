@@ -1,0 +1,4 @@
+// .gitignore
+// Prevención de fuga de llaves al repositorio
+firmware/src/secrets.cpp
+firmware/include/secrets.h
